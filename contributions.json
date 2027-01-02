@@ -5,19 +5,23 @@
   "days": [
     {
       "date": "2027-01-01",
+      "count": 1
+    },
+    {
+      "date": "2027-01-02",
       "count": 0
     }
   ],
   "months": [
     {
       "month": "2027-01",
-      "count": 0
+      "count": 1
     }
   ],
-  "streak_days": 0,
-  "total_contributions_year": 0,
-  "active_days": 0,
-  "busiest_day": "Monday",
+  "streak_days": 1,
+  "total_contributions_year": 1,
+  "active_days": 1,
+  "busiest_day": "Friday",
   "repos": [
     {
       "name": "flind",
